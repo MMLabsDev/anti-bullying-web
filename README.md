@@ -13,9 +13,9 @@ Visualización:
 * Interfaz dinámica y atractiva
 * Espacio para comentar `Usando Formspree`
 * Elementos visuales decorativos
+---
 
 ## Intención:
-
 ###​ Anti-bullying-web es una página web elaborada con 3 propósitos;
 
 * Crear mi primer sitio web usando todos mi conocimientos adquiridos. 
@@ -23,5 +23,7 @@ Visualización:
 * Contribuir a mi campaña a través de mis conocimientos.
 
 * Expandir mis conocimientos de programación web por medio de este proyecto.
+
+* Mejorar mi manejo de CSS.
 
 ### De momento el sitio solo cuenta con funciones y elementos básicos, los cuales iré mejorando a lo largo de la semana
