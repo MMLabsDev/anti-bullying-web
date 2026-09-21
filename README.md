@@ -1,6 +1,7 @@
 # anti-bullying-web
 
-### Mi primera página web `(Dedicada a un proyecto educativo de campañas anti-bullying)`
+### Mi primera página web 
+`(Dedicada a un proyecto educativo de campañas anti-bullying)`
 ---
 Visualización:
 
@@ -26,4 +27,4 @@ Visualización:
 
 * Mejorar mi manejo de CSS.
 
-### De momento el sitio solo cuenta con funciones y elementos básicos, los cuales iré mejorando a lo largo de la semana
+### De momento el sitio solo cuenta con funciones y elementos básicos, los cuales perfeccionaré a lo largo de mi aprendizaje en desarrollo web
