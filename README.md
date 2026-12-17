@@ -28,5 +28,6 @@ Visualización:
 * Mejorar mi manejo de CSS.
 
 * Aprender a usar github pages
-
+ 
+### Dije tres, y terminé diciendo 5, XD
 ### De momento el sitio solo cuenta con funciones y elementos básicos, los cuales perfeccionaré a lo largo de mi aprendizaje en desarrollo web
